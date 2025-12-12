@@ -94,3 +94,4 @@ If your last action gave you a bad result → do something different.  We wanted
 
 
 this wiki was written by Madelyn 
+the FSM was drawn by Nate
