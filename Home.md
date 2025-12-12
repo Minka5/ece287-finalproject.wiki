@@ -48,6 +48,8 @@ Switch encodings (right to left) :
 - 11- Grudger
 
 
+*This was done on a DE1-SoC board, using Quartus.
+
 ### Pictures and Videos:
 
 Progress:
