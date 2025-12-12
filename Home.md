@@ -30,8 +30,11 @@ FSM:
 For the board:
 
 SW[0] --> starts game 
+
 SW[1] --> dead switch
+
 SW[2] & SW[3] --> Player B 
+
 SW [4] & SW[5] --> Player A
 
 Switch encodings (right to left) : 
