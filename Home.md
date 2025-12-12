@@ -48,7 +48,7 @@ Switch encodings (right to left) :
 - 11- Grudger
 
 
-*This was done on a DE1-SoC board, using Quartus.
+*This was done on a DE1-SoC board, using Quartus (Quartus Prime 23.1std)
 
 ### Pictures and Videos:
 
