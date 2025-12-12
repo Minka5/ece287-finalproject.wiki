@@ -25,7 +25,7 @@ Strategy sets: Each player chooses to either cooperate or effect for each play.
 
 FSM: 
 
-
+![fsm](https://github.com/user-attachments/assets/2f783162-4a66-4c78-945c-ed998dc689ba)
 
 For the board:
 
@@ -37,12 +37,34 @@ SW [4] & SW[5] --> Player A
 Switch encodings (right to left) : 
 
 00- Tit for Tat
+
 01- LSFR (random)
+
 10- Always cooperate
+
 11- Grudger
 
 
-### Pictures and Videos
+### Pictures and Videos:
+
+Progress:
+
+![first day](https://github.com/user-attachments/assets/f4cd74a3-65f5-4088-a1a2-4fc4a106f935)
+
+![face](https://github.com/user-attachments/assets/b44a5fbd-a76d-4795-9942-fc2bd0a6a81a)
+
+https://youtube.com/shorts/9WFCuGkdGXE?si=LjSqvEacrdCuuzAW
+
+https://youtube.com/shorts/nTqDvDoRiOI?si=Am5-U72kpwI9pmjr
+https://youtube.com/shorts/V-kCBvTsMLo?si=U18OzXavtT2_-cDk
+https://youtube.com/shorts/fAj1m3IvHPc?si=kU3ahYjjmmtCGxDF
+
+Final image:
+
+![final](https://github.com/user-attachments/assets/a21151e8-d1f5-4dc4-9abd-f9af171ff26e) 
+
+
+
 
 ### Things we would change/add: 
 
