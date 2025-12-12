@@ -29,23 +29,23 @@ FSM:
 
 For the board:
 
-SW[0] --> starts game 
+- SW[0] --> starts game 
 
-SW[1] --> dead switch
+- SW[1] --> dead switch
 
-SW[2] & SW[3] --> Player B 
+- SW[2] & SW[3] --> Player B 
 
-SW [4] & SW[5] --> Player A
+- SW [4] & SW[5] --> Player A
 
 Switch encodings (right to left) : 
 
-00- Tit for Tat
+- 00- Tit for Tat
 
-01- LSFR (random)
+- 01- LSFR (random)
 
-10- Always cooperate
+- 10- Always cooperate
 
-11- Grudger
+- 11- Grudger
 
 
 ### Pictures and Videos:
@@ -56,11 +56,13 @@ Progress:
 
 ![face](https://github.com/user-attachments/assets/b44a5fbd-a76d-4795-9942-fc2bd0a6a81a)
 
-https://youtube.com/shorts/9WFCuGkdGXE?si=LjSqvEacrdCuuzAW
+- https://youtube.com/shorts/9WFCuGkdGXE?si=LjSqvEacrdCuuzAW
 
-https://youtube.com/shorts/nTqDvDoRiOI?si=Am5-U72kpwI9pmjr
-https://youtube.com/shorts/V-kCBvTsMLo?si=U18OzXavtT2_-cDk
-https://youtube.com/shorts/fAj1m3IvHPc?si=kU3ahYjjmmtCGxDF
+- https://youtube.com/shorts/nTqDvDoRiOI?si=Am5-U72kpwI9pmjr
+
+- https://youtube.com/shorts/V-kCBvTsMLo?si=U18OzXavtT2_-cDk
+
+- https://youtube.com/shorts/fAj1m3IvHPc?si=kU3ahYjjmmtCGxDF
 
 Final image:
 
@@ -86,7 +88,6 @@ If your last action gave you a bad result → do something different.  We wanted
 - Chatgpt & Cluade.ai for helping us explain errors, give ideas, write code we didn't know how to  write, and show us how to display stuff on VGA.
 - This youTube video: https://www.youtube.com/watch?v=mScpHTIi-kM
 - And this paper: The Evolution of Cooperation by Robert Axelrod and William D. Hamilton
-- previous game theory class that provided foundational theory knowledge 
 - We also want to thank Alba and Ben for showing us how they set up their filing system for the final project, spending MANY late nights together, and  helping us fix problems they had already had and figured out.
 
 
